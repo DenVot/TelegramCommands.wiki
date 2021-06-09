@@ -21,9 +21,9 @@ public class Commands : CommandsBase
 CommandsBase contains some useful void-s to dialogue with someone.
 
 ```csharp
-public string WaitReply(Message message, TimeSpan waitTime);
+protected string WaitReply(Message message, TimeSpan waitTime);
 
-public CallbackQuery WaitCallback(Message message, TimeSpan waitTime);
+protected CallbackQuery WaitCallback(Message message, TimeSpan waitTime);
 
-public InlineQuery WaitInline(Message message, TimeSpan waitTime);
+protected InlineQuery WaitInline(Message message, TimeSpan waitTime);
 ```
