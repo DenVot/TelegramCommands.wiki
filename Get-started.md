@@ -1,7 +1,7 @@
 # Get started
 
-First of all, you should know about `CommandsService`. This is main service that provides powerful interface for creating commands.
-You should initilize it with `ITelegramBotClient` and then register commands. You can register commands by using method `RegisterCommands<T>()`, where you should set type that extends `CommandsBase`.
+First of all, you should know about `CommandsService`. This is core service that provides powerful interface for building commands.
+You should initilize it with `ITelegramBotClient` and then register commands. You can register commands with `RegisterCommands<T>()` method , where you should set type that extends `CommandsBase`.
 
 ## Example
 ```csharp
@@ -9,7 +9,7 @@ ITelegramBotClient client = new TelegramBotClient("YOUR_TOKEN_HERE");
 var service = new CommandsService(client);
 service.RegisterCommands<SomeCommandsClassThatExtendsCommandBase>();
 ```
-If you have command class where constructor has parameters, you should set `IServiceProvider` that contains all parameters for constructor.
+If you have command class in which constructor has parameters, you should set `IServiceProvider` that contains all parameters for constructor.
 
 ## Example
 ```csharp
@@ -41,7 +41,7 @@ If you have more than one command class, you can create `CommandsServices` colle
 public class CommandsServices : IEnumerable<CommandsService>
 ```
 
-Why I should use this collection? If you create a lot of services and you upload them to Telegram, in chat will display only last command class's commands.
+Why I should use this collection? If you create a lot of services and you upload them to Telegram, only commands of last class will displayed in chat .
 
 ## Example of non-using collection
 
