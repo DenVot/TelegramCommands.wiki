@@ -16,7 +16,7 @@ public class Commands : CommandsBase
     }
 }
 ```
-# Some useful void-s
+# Some usefull void-s
 
 CommandsBase contains some useful void-s to dialogue with someone.
 
